@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/pp1.jpg">
+    <title>About Section Sedang - by JiwnDev</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #f0f4f8, #d9e2ec);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .intro p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: translateX(5px);
+        }
+
+        .feature-card h3 {
+            color: #333;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .feature-card .icon {
+            font-size: 1.5rem;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .stat-item .number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .stat-item .label {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .contact-info {
+            margin-top: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #667eea10, #764ba210);
+            border-radius: 10px;
+        }
+
+        .contact-info h2 {
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .contact-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .contact-item .icon {
+            font-size: 1.5rem;
+            color: #667eea;
+        }
+
+        .contact-item .info {
+            flex: 1;
+        }
+
+        .contact-item .info .label {
+            font-size: 0.85rem;
+            color: #999;
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .contact-item .info .value {
+            color: #333;
+            font-weight: 500;
+        }
+
+        .watermark {
+    position: fixed;     
+    top: 50%;             
+    left: 50%;            
+    transform: translate(-50%, -50%);
+    opacity: 0.15;        
+    pointer-events: none;
+    z-index: 9999;        
+}
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="about-section">
+            <div class="header">
+                <h1>Tentang Kami</h1>
+                <p>Solusi Digital Terpercaya untuk Bisnis Anda</p>
+            </div>
+
+            <div class="content">
+                <div class="intro">
+                    <p>
+                        Kami adalah tim profesional yang berdedikasi dalam memberikan solusi teknologi 
+                        terbaik untuk membantu bisnis Anda berkembang. Dengan pengalaman lebih dari 10 tahun, 
+                        kami telah membantu ratusan klien mencapai tujuan digital mereka.
+                    </p>
+                </div>
+
+                <div class="features">
+                    <div class="feature-card">
+                        <h3><span class="icon">🎯</span> Visi Kami</h3>
+                        <p>Menjadi mitra teknologi terpercaya yang membantu bisnis bertransformasi digital dengan solusi inovatif dan efektif.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3><span class="icon">💼</span> Misi Kami</h3>
+                        <p>Memberikan layanan berkualitas tinggi dengan fokus pada kepuasan klien dan hasil yang terukur.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3><span class="icon">⚡</span> Keunggulan</h3>
+                        <p>Tim berpengalaman, teknologi terkini, dan dukungan pelanggan 24/7 untuk kesuksesan proyek Anda.</p>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="number">200+</span>
+                        <span class="label">Proyek Selesai</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">150+</span>
+                        <span class="label">Klien Puas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">10+</span>
+                        <span class="label">Tahun Pengalaman</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">50+</span>
+                        <span class="label">Penghargaan</span>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Hubungi Kami</h2>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <span class="icon">📧</span>
+                            <div class="info">
+                                <span class="label">Email</span>
+                                <span class="value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="40292e262f003025323533212821212e6e232f2d">[email&#160;protected]</a></span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📱</span>
+                            <div class="info">
+                                <span class="label">Telepon</span>
+                                <span class="value">+62 21 1234 5678</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <div class="info">
+                                <span class="label">Alamat</span>
+                                <span class="value">Jakarta, Indonesia</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">🌐</span>
+                            <div class="info">
+                                <span class="label">Website</span>
+                                <span class="value">www.perusahaan.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="watermark">by JiwanDev</div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scroll untuk navigasi
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('About Section Medium loaded');
+            
+            // Efek hover sederhana pada feature cards
+            const cards = document.querySelectorAll('.feature-card');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.boxShadow = '0 4px 12px rgba(102, 126, 234, 0.2)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.boxShadow = 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
